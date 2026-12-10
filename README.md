@@ -47,13 +47,15 @@ Training uses ImageNet initialization, Adam, and binary cross-entropy with logit
 
 ## Checkpoints
 
-Download links are pending. Once available, place the files in your local `ckpt/` directory.
+Download the official weights from [Hugging Face](https://huggingface.co/zsl1997/Sine-Detection/tree/fed77567d72b25caa05567124e590dbb6070e51e). An alternative is the [Baidu Netdisk share](https://pan.baidu.com/s/1B0a9BwvQ7KU3d2OD-K16Wg?pwd=7rmz) (access code: `7rmz`); open `Sine-Detection-GitHub/ckpt` to find the three weights.
+
+Place the downloaded `.pth` files in your local `ckpt/` directory without renaming them. The Hugging Face links below are pinned to the release commit. Use the SHA-256 checksums to verify files from either source.
 
 | Checkpoint | File | Download | SHA-256 |
 | --- | --- | --- | --- |
-| GenImage | `runs_sine_8_max_patch64_genimage_best.pth` | Pending | `4b86f4961af7fe2417a2a09fceb30433b0c15f1d29ea67cb3abff2e74f461faf` |
-| Synthbuster | `runs_sine_8_max_patch64_syn_best.pth` | Pending | `b4fec10fe8a0e0898165128f153ff900f5bb568ab3ab5e73dcfca25d16f0462a` |
-| WildRF | `runs_sine_8_max_patch64_wildrf_best.pth` | Pending | `2ff2df280c2bbf2049386ab177286073ef7bf4e1241e0608d031007dfe09e269` |
+| GenImage | `runs_sine_8_max_patch64_genimage_best.pth` | [Download](https://huggingface.co/zsl1997/Sine-Detection/resolve/fed77567d72b25caa05567124e590dbb6070e51e/runs_sine_8_max_patch64_genimage_best.pth) | `4b86f4961af7fe2417a2a09fceb30433b0c15f1d29ea67cb3abff2e74f461faf` |
+| Synthbuster | `runs_sine_8_max_patch64_syn_best.pth` | [Download](https://huggingface.co/zsl1997/Sine-Detection/resolve/fed77567d72b25caa05567124e590dbb6070e51e/runs_sine_8_max_patch64_syn_best.pth) | `b4fec10fe8a0e0898165128f153ff900f5bb568ab3ab5e73dcfca25d16f0462a` |
+| WildRF | `runs_sine_8_max_patch64_wildrf_best.pth` | [Download](https://huggingface.co/zsl1997/Sine-Detection/resolve/fed77567d72b25caa05567124e590dbb6070e51e/runs_sine_8_max_patch64_wildrf_best.pth) | `2ff2df280c2bbf2049386ab177286073ef7bf4e1241e0608d031007dfe09e269` |
 
 ## Inference and evaluation
 
