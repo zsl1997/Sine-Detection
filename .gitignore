@@ -1,0 +1,17 @@
+/ckpt/
+/data/
+/runs/
+/runs_*/
+/output/
+/.venv/
+.env
+.env.*
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+Thumbs.db
